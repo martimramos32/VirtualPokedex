@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.pokemon.virtualpokedex.ui.list.ListViewModel

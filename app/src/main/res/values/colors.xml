@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Theme Colors -->
+    <color name="md_primary">#DC2626</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#FEE2E2</color>
+    <color name="md_on_primary_container">#450A0A</color>
+    <color name="md_secondary">#1E3A5F</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_surface">#FAFAFA</color>
+    <color name="md_on_surface">#1C1B1F</color>
+    <color name="md_on_surface_variant">#6B7280</color>
+    <color name="md_error">#B91C1C</color>
+
+    <!-- Pokémon Type Colors -->
+    <color name="type_normal">#A8A878</color>
+    <color name="type_fire">#F08030</color>
+    <color name="type_water">#6890F0</color>
+    <color name="type_grass">#78C850</color>
+    <color name="type_electric">#F8D030</color>
+    <color name="type_ice">#98D8D8</color>
+    <color name="type_fighting">#C03028</color>
+    <color name="type_poison">#A040A0</color>
+    <color name="type_ground">#E0C068</color>
+    <color name="type_flying">#A890F0</color>
+    <color name="type_psychic">#F85888</color>
+    <color name="type_bug">#A8B820</color>
+    <color name="type_rock">#B8A038</color>
+    <color name="type_ghost">#705898</color>
+    <color name="type_dragon">#7038F8</color>
+    <color name="type_fairy">#EE99AC</color>
+</resources>

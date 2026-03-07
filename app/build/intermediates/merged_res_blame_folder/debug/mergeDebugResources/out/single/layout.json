@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.pokemon.virtualpokedex.app-mergeDebugResources-47:/layout/fragment_pokemon_list.xml",
+        "source": "com.pokemon.virtualpokedex.app-main-50:/layout/fragment_pokemon_list.xml"
+    },
+    {
+        "merged": "com.pokemon.virtualpokedex.app-mergeDebugResources-47:/layout/fragment_pokemon_detail.xml",
+        "source": "com.pokemon.virtualpokedex.app-main-50:/layout/fragment_pokemon_detail.xml"
+    },
+    {
+        "merged": "com.pokemon.virtualpokedex.app-mergeDebugResources-47:/layout/item_pokemon.xml",
+        "source": "com.pokemon.virtualpokedex.app-main-50:/layout/item_pokemon.xml"
+    },
+    {
+        "merged": "com.pokemon.virtualpokedex.app-mergeDebugResources-47:/layout/activity_main.xml",
+        "source": "com.pokemon.virtualpokedex.app-main-50:/layout/activity_main.xml"
+    }
+]

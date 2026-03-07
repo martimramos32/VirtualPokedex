@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Virtual Pokédex</string>
+    <string name="pokemon_image">Pokémon Image</string>
+    <string name="error_icon">Error</string>
+    <string name="error_loading">Something went wrong. Please try again.</string>
+    <string name="retry">Retry</string>
+    <string name="stats_title">Stats</string>
+    <string name="height_label">Height</string>
+    <string name="weight_label">Weight</string>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_error">#B91C1C</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_on_primary_container">#450A0A</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_on_surface">#1C1B1F</color>
+    <color name="md_on_surface_variant">#6B7280</color>
+    <color name="md_primary">#DC2626</color>
+    <color name="md_primary_container">#FEE2E2</color>
+    <color name="md_secondary">#1E3A5F</color>
+    <color name="md_surface">#FAFAFA</color>
+    <color name="type_bug">#A8B820</color>
+    <color name="type_dragon">#7038F8</color>
+    <color name="type_electric">#F8D030</color>
+    <color name="type_fairy">#EE99AC</color>
+    <color name="type_fighting">#C03028</color>
+    <color name="type_fire">#F08030</color>
+    <color name="type_flying">#A890F0</color>
+    <color name="type_ghost">#705898</color>
+    <color name="type_grass">#78C850</color>
+    <color name="type_ground">#E0C068</color>
+    <color name="type_ice">#98D8D8</color>
+    <color name="type_normal">#A8A878</color>
+    <color name="type_poison">#A040A0</color>
+    <color name="type_psychic">#F85888</color>
+    <color name="type_rock">#B8A038</color>
+    <color name="type_water">#6890F0</color>
+    <string name="app_name">Virtual Pokédex</string>
+    <string name="error_icon">Error</string>
+    <string name="error_loading">Something went wrong. Please try again.</string>
+    <string name="height_label">Height</string>
+    <string name="pokemon_image">Pokémon Image</string>
+    <string name="retry">Retry</string>
+    <string name="stats_title">Stats</string>
+    <string name="weight_label">Weight</string>
+    <style name="Theme.VirtualPokedex" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_on_primary_container</item>
+
+        
+        <item name="colorSecondary">@color/md_secondary</item>
+        <item name="colorOnSecondary">@color/md_on_secondary</item>
+
+        
+        <item name="colorSurface">@color/md_surface</item>
+        <item name="colorOnSurface">@color/md_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/md_on_surface_variant</item>
+
+        
+        <item name="colorError">@color/md_error</item>
+
+        
+        <item name="android:statusBarColor">@color/md_primary</item>
+    </style>
+</resources>

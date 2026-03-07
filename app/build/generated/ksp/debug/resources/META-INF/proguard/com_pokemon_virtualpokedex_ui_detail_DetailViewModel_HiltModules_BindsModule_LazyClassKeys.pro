@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.pokemon.virtualpokedex.ui.detail.DetailViewModel

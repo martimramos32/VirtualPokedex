@@ -1,0 +1,33 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/nav_graph"
+app:startDestination="@id/pokemonListFragment" >
+<fragment
+    android:id="@+id/pokemonListFragment"
+    android:name="com.pokemon.virtualpokedex.ui.list.PokemonListFragment"
+    android:label="Pokémon List"
+    tools:layout="@layout/fragment_pokemon_list" >
+
+    <action
+        android:id="@+id/action_pokemonListFragment_to_pokemonDetailFragment"
+        app:destination="@id/pokemonDetailFragment"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_left"
+        app:popExitAnim="@anim/slide_out_right" />
+
+</fragment>
+<fragment
+    android:id="@+id/pokemonDetailFragment"
+    android:name="com.pokemon.virtualpokedex.ui.detail.PokemonDetailFragment"
+    android:label="Pokémon Detail"
+    tools:layout="@layout/fragment_pokemon_detail" >
+
+    <argument
+        android:name="pokemonId"
+        app:argType="integer" />
+
+</fragment>
+</navigation>
