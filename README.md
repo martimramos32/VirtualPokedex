@@ -3,7 +3,7 @@
 **Disciplina:** Desenvolvimento de Aplicações Móveis (DAM)
 **Aluno:** Martim Machado Ramos
 **Data:** 7 de março de 2026
-**URL do Repositório:** [publicar posteriormente o link do GitHub]
+**URL do Repositório:** https://github.com/martimramos32/VirtualPokedex
 
 ## 1. Introdução
 O objetivo desta fase do trabalho foi explorar a criação autónoma de código usando Inteligência Artificial. A missão foi criar uma aplicação nova do zero, uma "Pokédex Virtual", com a ajuda de ferramentas inteligentes.
@@ -44,6 +44,7 @@ Como usei uma base de dados totalmente pública e gratuita (PokeAPI), garanti qu
 
 ## 12. Controlo de Versões e Histórico
 Neste projeto, devido a algumas dúvidas quanto à criação de um possível repositório (que é o caso deste em questão) todas as alterações realizadas ao longo do projeto ficaram guardadas localmente no disco do meu computador. Mais tarde quando percebi realmente que era necessário criar um repositório para este projeto já tinha feito todas as alterações ao projeto, por isso a existência de um único "commit" dado.
+
 ## 13. Dificuldades e Aprendizagens
 A maior dor de cabeça foram as configurações do computador. A IA tentou construir o projeto com ferramentas antigas que não funcionavam com o meu Java moderno. Aprendi que é preciso dar instruções muito estritas e exatas sobre as versões que a máquina deve usar.
 
